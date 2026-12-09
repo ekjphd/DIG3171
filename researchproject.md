@@ -17,6 +17,12 @@ Research shows that informal, user-driven spaces are rapidly reshaping how peopl
 
 Ultimately, this project shows that while social media has broadened access to coding education, open access alone is insufficient without digital literacy and clear organization. As more people turn to platforms like TikTok and YouTube to build their skills, knowing how to evaluate and filter online content is just as important as learning the code itself. Ideally, learners will leave with the understanding that, with the right structure, everyday social media feeds can be transformed from overwhelming distractions into reliable, empowering pathways for self-directed learning.
 
+# Interactive Twine Prototype
+
+Explore the playable prototype below, or [open Hashtag Higher Ed in a new tab]({{ '/Hashtag%20Higher%20Ed.html' | relative_url }}).
+
+<iframe src="{{ '/Hashtag%20Higher%20Ed.html' | relative_url }}" title="Hashtag Higher Ed interactive Twine prototype" width="100%" height="700" style="border: 1px solid #ccc;"></iframe>
+
 # Works Cited
 
 <style>
