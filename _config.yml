@@ -1,2 +1,5 @@
 theme: jekyll-theme-cayman
-Title: DIG 3171 Example Repository 
+title: Birdsong Digital Humanities
+description: Digital Humanities Course Projects
+baseurl: "/Birdsong-Digital-Humanities"
+url: "https://tgsn12.github.io"
